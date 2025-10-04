@@ -25,4 +25,3 @@ Una vez instaladas las dependencias, ejecutar:
 python3.X front.py
 
 (python3.12)
-# Trabajo-1-Rob_Industrial
