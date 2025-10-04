@@ -1,0 +1,5 @@
+point2d
+pygame
+ezgame
+numpy
+sympy
